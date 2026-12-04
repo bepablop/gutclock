@@ -1,0 +1,37 @@
+{
+  "format_version": 1,
+  "version": 3,
+  "fields": {
+    "players": {
+      "label": "Player names",
+      "description": "Comma-separated, e.g. Anna, Bob, Chris: the bar takes turns and keeps a table on the back. Latin letters only. Empty: one player.",
+      "type": "string",
+      "default": "",
+      "max_length": 200
+    },
+    "perfect": {
+      "label": "Perfect hit within, s",
+      "description": "How close to the target counts as perfect and gets the rainbow show.",
+      "type": "enum",
+      "default": "0.01",
+      "options": [
+        { "value": "0.01", "label": "0.01" },
+        { "value": "0.02", "label": "0.02" },
+        { "value": "0.05", "label": "0.05" },
+        { "value": "0.1", "label": "0.1" },
+        { "value": "0.2", "label": "0.2" },
+        { "value": "0.5", "label": "0.5" },
+        { "value": "1", "label": "1" },
+        { "value": "2", "label": "2" },
+        { "value": "5", "label": "5" },
+        { "value": "10", "label": "10" }
+      ]
+    },
+    "sound": {
+      "label": "Sounds",
+      "description": "Beeps on the 3, 2, 1 before a try, a fanfare on a perfect hit and a buzz when the time runs out.",
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

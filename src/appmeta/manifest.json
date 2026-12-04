@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.bepablop.gutclock",
+  "name": "Gut Clock",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Press Start when you think ten seconds have passed, with no clock to watch.",
+  "author": "bepablop"
+}
